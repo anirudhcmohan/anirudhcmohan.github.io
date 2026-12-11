@@ -48,8 +48,13 @@
           <p>Body text</p>
 
           <!--
+          Accessible image guidelines (WCAG 2.2 SC 1.1.1 & SC 1.3.1):
+          - Informative images (Technique H37, G94): write concise, context-specific alt text describing what the image shows without repeating the figcaption verbatim.
+          - Purely decorative images (Technique H67): use an empty alt attribute (alt="") so screen readers skip them.
+          - Avoid non-equivalent placeholders (Failure F30): never use filenames, URLs, or generic labels like "image" or "photo".
+
           <figure>
-            <img src="./writings-images/post-slug/image.jpg" alt="Image description" loading="lazy" decoding="async">
+            <img src="./writings-images/post-slug/image.jpg" alt="Replace with a concise description of the image and its context" loading="lazy" decoding="async">
             <figcaption>Image caption</figcaption>
           </figure>
           -->
