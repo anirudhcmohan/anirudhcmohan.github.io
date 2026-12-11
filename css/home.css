@@ -209,21 +209,11 @@ a:focus-visible {
   text-decoration-thickness: 1px;
 }
 
-/* ===== FOOTER NAV ===== */
-.site-footer {
-  margin-top: 64px;
-  padding-top: 24px;
-  border-top: 1px solid var(--border);
+.notes-more {
+  margin-top: 20px;
 }
 
-.footer-nav {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 24px;
-}
-
-.footer-nav a {
+.all-notes-link {
   display: inline-flex;
   align-items: center;
   font-size: 0.9375rem;
@@ -232,8 +222,8 @@ a:focus-visible {
   transition: color 0.15s ease;
 }
 
-.footer-nav a:hover,
-.footer-nav a:focus-visible {
+.all-notes-link:hover,
+.all-notes-link:focus-visible {
   color: var(--accent);
   text-decoration: underline;
   text-decoration-color: var(--accent);
@@ -264,16 +254,11 @@ a:focus-visible {
     padding: 12px 0;
   }
 
-  .site-footer {
-    margin-top: 52px;
-    padding-top: 20px;
+  .notes-more {
+    margin-top: 12px;
   }
 
-  .footer-nav {
-    gap: 4px 20px;
-  }
-
-  .footer-nav a,
+  .all-notes-link,
   .skip-link {
     min-height: 44px;
     display: inline-flex;
