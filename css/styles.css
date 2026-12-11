@@ -548,6 +548,29 @@ img {
   box-shadow: 0 16px 64px rgba(0, 0, 0, 0.15);
 }
 
+figure {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+figure .my-images-preview {
+  margin: 0 auto 1.5rem;
+}
+
+.writing-caption {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+figcaption.writing-caption {
+  display: block;
+  max-width: 600px;
+  margin: 0.75rem auto 0;
+  text-align: center;
+}
+
 /* ===== RESPONSIVE DESIGN ===== */
 @media (max-width: 768px) {
   body {

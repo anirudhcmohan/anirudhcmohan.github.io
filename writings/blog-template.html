@@ -50,15 +50,20 @@
                 <b class="writing-section-lead">Section header</b>
                 <br><br>
                 Body text
-                <br><br>
-                <img src="image-url" class="my-images-preview" />
-                <br><br>
-                <img src="image-url" class="my-images-preview" />
-                <br><br>
-                <img src="image-url" class="my-images-preview" />
-                <br>
-                <b class="writing-caption">image caption</b>
-                <br><br>
+            </p>
+            <!--
+                Accessible image guidelines (WCAG 2.2 SC 1.1.1 & SC 1.3.1):
+                - Informative images (Technique H37, G94): write concise, context-specific alt text describing what the image shows without repeating the figcaption verbatim.
+                - Purely decorative images (Technique H67): use an empty alt attribute (alt="") so screen readers skip them.
+                - Avoid non-equivalent placeholders (Failure F30): never use filenames, URLs, or generic labels like "image" or "photo".
+            -->
+            <figure>
+                <img src="image-url" class="my-images-preview" alt="Replace with a concise description of the first image and its context" />
+                <img src="image-url" class="my-images-preview" alt="Replace with a concise description of the second image and its context" />
+                <img src="image-url" class="my-images-preview" alt="Replace with a concise description of the third image and its context" />
+                <figcaption class="writing-caption">image caption</figcaption>
+            </figure>
+            <p class="writing-body-text">
                 Body text
                 <br><br>
                 If you have any thoughts, comments, or ideas based on anything I shared, please 
