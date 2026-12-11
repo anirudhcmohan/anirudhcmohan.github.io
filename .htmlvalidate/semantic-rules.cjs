@@ -14,7 +14,7 @@ class NoH3InLink extends Rule {
         return;
       }
       if (target.closest("a")) {
-        this.report(target, "<h3> must not be nested inside <a>; use <nav> with <a class=\"logo\"> instead");
+        this.report(target, "<h3> must not be nested inside <a>; use <nav> with <a class=\"nav-brand\"> instead");
       }
     });
   }
