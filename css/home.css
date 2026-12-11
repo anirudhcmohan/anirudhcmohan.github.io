@@ -8,6 +8,9 @@
   --border: #E6E1D8;
   --accent: #B34A2F;
   --avatar-bg: #F2EFE9;
+  --focus-ring-color: var(--accent);
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 3px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -72,10 +75,22 @@ body {
   top: 16px;
 }
 
-a:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
+a {
   border-radius: 2px;
+}
+
+a:focus {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+
+a:focus:not(:focus-visible) {
+  outline: none;
+}
+
+a:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
 }
 
 /* ===== PAGE LAYOUT ===== */
@@ -581,6 +596,17 @@ a:focus-visible {
     min-height: 44px;
     display: inline-flex;
     align-items: center;
+  }
+}
+
+/* ===== FORCED COLORS (WINDOWS HIGH CONTRAST) ===== */
+@media (forced-colors: active) {
+  :root {
+    --focus-ring-color: Highlight;
+  }
+
+  a:focus-visible {
+    outline-style: solid;
   }
 }
 
