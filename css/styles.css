@@ -340,6 +340,48 @@ nav .nav-links a.active::after {
   margin-bottom: 1.5rem;
 }
 
+.body-text h2 {
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.content-list {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.content-list li {
+  margin-bottom: 1rem;
+  padding-left: 0.25rem;
+}
+
+.content-list li:last-child {
+  margin-bottom: 0;
+}
+
+.content-list--media {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.content-list--media li {
+  position: relative;
+  padding-left: 0;
+  margin-bottom: 2rem;
+}
+
+/* Preserve list semantics in Safari/VoiceOver when visual bullets are hidden */
+.content-list--media li::before {
+  content: "\200B";
+  position: absolute;
+}
+
 /* ===== NOTES PAGE ===== */
 .notes-header {
   text-align: center;
@@ -526,6 +568,66 @@ nav .nav-links a.active::after {
   font-style: italic;
 }
 
+.note-content h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.note-content h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.35;
+}
+
+.note-content ol,
+.note-content ul {
+  margin-bottom: 1.75rem;
+  padding-left: 1.5rem;
+  color: var(--text-secondary);
+}
+
+.note-content ol {
+  list-style-type: decimal;
+}
+
+.note-content ul {
+  list-style-type: disc;
+}
+
+.note-content li {
+  margin-bottom: 0.875rem;
+  padding-left: 0.25rem;
+}
+
+.note-content li:last-child {
+  margin-bottom: 0;
+}
+
+.note-content figure {
+  margin: 2rem 0;
+}
+
+.note-content figure .my-images-preview {
+  margin: 0 auto 0.75rem;
+}
+
+.note-content figcaption {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
 /* ===== IMAGES ===== */
 img {
   max-width: 100%;
@@ -624,6 +726,17 @@ img {
   
   .note-content {
     font-size: 1rem;
+  }
+
+  .note-content h2 {
+    font-size: 1.35rem;
+    margin-top: 2rem;
+  }
+
+  .note-content ol,
+  .note-content ul,
+  .content-list {
+    padding-left: 1.25rem;
   }
 }
 

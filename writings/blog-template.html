@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html lang="en">
     <head>
         <meta charset="utf-8">
         <title>Blog post title</title>
@@ -21,50 +22,39 @@
         </script>   
     </head>
     <body>
-        <!-- <script src="js/scripts.js"></script> -->
-        <h3>
-            <a id="logo" href="../index.html">
-                Ani Mohan
-            </a>
-        </h3>
-        <div class="writing-header">
-            <h1 class="writing-title">
-                Blog post title
-            </h1>
-            <p class="writing-date">
-                Month Year
-            </p>
-            <p class="writing-body-text">            
-                Body text
-                <br><br>
-                Body text
-                <br><br>
-                <b class="writing-section-lead">Section header</b>
-                <br><br>
-                Body text
-                <br><br>
-                Body text
-                <br><br>
-                Body text <a href="link-url" target="_blank">URL text</a>.
-                <br><br>
-                <b class="writing-section-lead">Section header</b>
-                <br><br>
-                Body text
-                <br><br>
-                <img src="image-url" class="my-images-preview" />
-                <br><br>
-                <img src="image-url" class="my-images-preview" />
-                <br><br>
-                <img src="image-url" class="my-images-preview" />
-                <br>
-                <b class="writing-caption">image caption</b>
-                <br><br>
-                Body text
-                <br><br>
-                If you have any thoughts, comments, or ideas based on anything I shared, please 
-                <a href="mailto:anirudh.c.mohan@gmail.com">email me</a> and let’s discuss!
-            </p>
-        </div>
-        
+        <a href="#main" class="skip-link">Skip to main content</a>
+        <nav aria-label="Main navigation">
+            <a href="../index.html" class="logo">Ani Mohan</a>
+            <ul class="nav-links">
+                <li><a href="../notes.html">Notes</a></li>
+            </ul>
+        </nav>
+        <main id="main">
+            <article class="note-article">
+                <header class="note-header">
+                    <h1 class="note-title">Blog post title</h1>
+                    <time class="note-meta" datetime="2026-01-01">Month Year</time>
+                </header>
+                <div class="note-content">
+                    <p>Body text</p>
+                    <p>Body text</p>
+                    <h2>Section header</h2>
+                    <p>Body text</p>
+                    <p>Body text</p>
+                    <p>Body text <a href="link-url" target="_blank">URL text</a>.</p>
+                    <h2>Section header</h2>
+                    <p>Body text</p>
+                    <img src="image-url" class="my-images-preview" alt="Descriptive alt text" />
+                    <img src="image-url" class="my-images-preview" alt="Descriptive alt text" />
+                    <figure>
+                        <img src="image-url" class="my-images-preview" alt="Descriptive alt text" />
+                        <figcaption>Image caption</figcaption>
+                    </figure>
+                    <p>Body text</p>
+                    <p>If you have any thoughts, comments, or ideas based on anything I shared, please
+                        <a href="mailto:anirudh.c.mohan@gmail.com">email me</a> and let’s discuss!</p>
+                </div>
+            </article>
+        </main>
     </body>
 </html>

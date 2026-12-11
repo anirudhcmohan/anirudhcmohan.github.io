@@ -1,0 +1,21 @@
+{
+  "extends": ["html-validate:recommended"],
+  "plugins": ["./.htmlvalidate/semantic-rules.cjs"],
+  "rules": {
+    "heading-level": "error",
+    "close-order": "error",
+    "no-implicit-close": "error",
+    "semantic/no-h3-in-link": "error",
+    "semantic/no-consecutive-br": "error",
+    "semantic/no-deprecated-classes": "error",
+    "no-trailing-whitespace": "off",
+    "void-style": "off",
+    "no-raw-characters": "off",
+    "no-redundant-role": "off",
+    "no-inline-style": "off",
+    "script-type": "off",
+    "valid-id": "off",
+    "require-sri": "off",
+    "wcag/h37": "error"
+  }
+}
