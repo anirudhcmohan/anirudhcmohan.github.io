@@ -24,6 +24,9 @@
   --shadow-xl: 0 24px 80px rgba(0, 0, 0, 0.15);
   --gradient-primary: linear-gradient(135deg, #0066CC 0%, #0052A3 100%);
   --gradient-subtle: linear-gradient(180deg, rgba(0, 102, 204, 0.02) 0%, rgba(0, 102, 204, 0.01) 100%);
+  --focus-ring-color: var(--primary-blue);
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 3px;
 }
 
 html {
@@ -118,6 +121,7 @@ strong {
 a {
   color: #0066CC;
   text-decoration: none;
+  border-radius: 2px;
   transition: all 0.2s ease;
 }
 
@@ -127,9 +131,17 @@ a:hover {
 }
 
 a:focus {
-  outline: 2px solid #0066CC;
-  outline-offset: 2px;
-  border-radius: 2px;
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+
+a:focus:not(:focus-visible) {
+  outline: none;
+}
+
+a:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
 }
 
 /* ===== NAVIGATION ===== */
@@ -292,11 +304,6 @@ nav .nav-links a.active::after {
   transform: translateY(-1px);
 }
 
-.cta:focus {
-  outline: none;
-  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.3);
-}
-
 /* ===== INTRO SECTION ===== */
 .intro {
   text-align: center;
@@ -367,7 +374,7 @@ nav .nav-links a.active::after {
   border-radius: 16px;
   padding: 0;
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-  overflow: hidden;
+  overflow: visible;
   position: relative;
   will-change: transform;
 }
@@ -378,14 +385,18 @@ nav .nav-links a.active::after {
   top: 0;
   left: 0;
   right: 0;
-  height: 3px;
+  height: 16px;
   background: var(--gradient-primary);
+  border-radius: 16px 16px 0 0;
+  clip-path: inset(0 0 calc(100% - 3px) 0);
+  pointer-events: none;
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.25s ease;
 }
 
-.note-card:hover::before {
+.note-card:hover::before,
+.note-card:focus-within::before {
   transform: scaleX(1);
 }
 
@@ -401,17 +412,13 @@ nav .nav-links a.active::after {
   text-decoration: none;
   color: inherit;
   height: 100%;
+  border-radius: inherit;
 }
 
 .note-link:hover,
 .note-link:focus {
   text-decoration: none;
   color: inherit;
-}
-
-.note-link:focus {
-  outline: 2px solid var(--primary-blue);
-  outline-offset: 2px;
 }
 
 .note-title {
@@ -607,6 +614,11 @@ img {
   .note-card {
     border-radius: 12px;
   }
+
+  .note-card::before {
+    height: 12px;
+    border-radius: 12px 12px 0 0;
+  }
   
   .note-link {
     padding: 1.5rem;
@@ -691,6 +703,17 @@ img {
     --text-primary: #000;
     --text-secondary: #333;
     --border-light: #666;
+  }
+}
+
+/* Forced colors (Windows High Contrast) mode support */
+@media (forced-colors: active) {
+  :root {
+    --focus-ring-color: Highlight;
+  }
+
+  a:focus-visible {
+    outline-style: solid;
   }
 }
 
