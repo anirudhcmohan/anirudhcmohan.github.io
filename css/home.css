@@ -147,17 +147,17 @@ a:focus-visible {
   margin-bottom: 16px;
 }
 
-/* ===== NOW ===== */
-.now-list {
+/* ===== LEARNING ===== */
+.learning-list {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
-.now-list li {
+.learning-list li {
   font-size: 0.96875rem;
-  line-height: 1.6;
+  line-height: 1.55;
   color: var(--body);
 }
 
