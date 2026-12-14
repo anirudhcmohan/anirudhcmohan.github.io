@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Newsreader:wght@400&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Newsreader:wght@400&amp;display=swap" rel="stylesheet"></noscript>
   <link rel="icon" type="image/png" href="./images/favicon.png">
-  <link rel="preload" href="https://pbs.twimg.com/profile_images/2128587037276319744/xWGRx96A_400x400.jpg" as="image" type="image/jpeg">
+  <link rel="preload" href="./images/avatar-128.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="./css/home.css">
 </head>
 
@@ -32,7 +32,10 @@
     <main id="main">
       <header class="intro">
         <div class="identity">
-          <img class="avatar" src="https://pbs.twimg.com/profile_images/2128587037276319744/xWGRx96A_400x400.jpg" alt="Ani Mohan" width="64" height="64" loading="eager" decoding="async">
+          <picture>
+            <source type="image/webp" srcset="./images/avatar-128.webp">
+            <img class="avatar" src="./images/avatar-128.jpg" alt="Ani Mohan" width="64" height="64" loading="eager" decoding="async">
+          </picture>
           <span class="name">Ani Mohan</span>
         </div>
         <h1 class="headline">Building consumer AI at Google Labs.</h1>
