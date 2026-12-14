@@ -462,7 +462,7 @@ a:focus-visible {
 .prose h3 {
   font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
   font-size: 1.1875rem;
-  font-weight: 500;
+  font-weight: 400;
   line-height: 1.35;
   color: var(--ink);
   margin-top: 28px;
