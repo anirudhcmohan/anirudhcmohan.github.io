@@ -457,6 +457,10 @@ a:focus-visible {
   margin: 28px 0;
 }
 
+.prose figure img + img {
+  margin-top: 28px;
+}
+
 .prose img {
   display: block;
   max-width: 100%;
